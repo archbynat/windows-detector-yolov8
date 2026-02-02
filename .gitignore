@@ -1,0 +1,17 @@
+# Ignorar archivos gigantes
+*.mp4
+*.avi
+*.mov
+
+# Ignorar carpeta de dataset (son muchas fotos)
+dataset_fotos/
+train/
+valid/
+test/
+
+# Ignorar archivos temporales de Python
+__pycache__/
+*.pyc
+
+# (Opcional) Si tienes un archivo con tu API Key, agrégalo aquí:
+descargar.py

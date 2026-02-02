@@ -1,0 +1,65 @@
+============================================================
+📊 YOLO DATASET VALIDATOR
+============================================================
+
+Please enter the full path to your dataset folder.
+(The folder that contains data.yaml)
+
+Example:
+  /Users/apple/Downloads/Dataset_Labeling_Bounding_Box
+
+Or drag and drop the folder here and press Enter:
+------------------------------------------------------------
+Dataset path: 
+✅ Dataset folder: .
+
+📁 Contents of dataset folder:
+  📄 data.yaml
+  📄 README.dataset.txt
+  📄 README.roboflow.txt
+  📄 reporte_analisis.txt
+  📂 train/
+  📄 validator.py
+
+📝 Contents of data.yaml:
+  train: ../train/images
+  val: ../valid/images
+  test: ../test/images
+  nc: 1
+  names: ['window']
+  roboflow: {'workspace': 'hardwareiiroboflow', 'project': 'windows-detector', 'version': 1, 'license': 'CC BY 4.0', 'url': 'https://universe.roboflow.com/hardwareiiroboflow/windows-detector/dataset/1'}
+
+📘 Classes: ['window']
+
+📂 TRAIN:
+  Relative path from YAML: ../train/images
+  ✅ Found at: ./train/images
+  📊 Images found: 347
+
+📂 VAL:
+  Relative path from YAML: ../valid/images
+  ❌ Images directory not found!
+
+📂 TEST:
+  Relative path from YAML: ../test/images
+  ❌ Images directory not found!
+
+============================================================
+📊 OVERALL STATISTICS
+============================================================
+
+📈 CLASS DISTRIBUTION (across all splits):
+  window: 3342 objects
+
+⚠️  Missing label files: 20
+
+============================================================
+🖼️  VISUAL SAMPLE CHECK
+============================================================
+Showing ONE random image from each split with bounding boxes...
+
+📸 Showing sample from TRAIN...
+
+============================================================
+✅ DATASET VALIDATION COMPLETE!
+============================================================
