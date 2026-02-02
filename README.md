@@ -4,8 +4,7 @@ This repository contains a Computer Vision project developed for the **Hardware 
 
 The goal of the project is to detect architectural elements (specifically **windows**) in video streams of Barcelona facades using a custom-trained **YOLOv8** model running on a **ROS2** environment via WSL.
 
-![YOLO Detection Sample](https://placehold.co/600x400?text=Insert+Screenshot+Here)
-*(Place a screenshot of your detection here for extra visual impact)*
+<img width="808" height="877" alt="Captura de pantalla 2026-02-02 220855" src="https://github.com/user-attachments/assets/ce376661-b04b-4b9b-80f2-c1688e259851" />
 
 ## 🚀 Project Overview
 
